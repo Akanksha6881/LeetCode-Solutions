@@ -4,13 +4,15 @@ public:
         int n=s.length(),m=t.length();
         if(n!=m) return false;
 
-        sort(s.begin(),s.end());
-        sort(t.begin(),t.end());
+        int arr[26]={0};
 
         for(int i=0;i<n;i++){
-            if(s[i]!=t[i]){
-                return false;
-            }
+            arr[s[i]-'a']++;
+            arr[t[i]-'a']--;
+        }
+
+        for(int i=0;i<26;i++){
+            if(arr[i]!=0) return false;
         }
         return true;
     }
