@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0704-binary-search](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
