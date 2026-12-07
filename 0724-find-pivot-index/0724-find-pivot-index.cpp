@@ -3,21 +3,27 @@ public:
     int pivotIndex(vector<int>& nums) {
         int n=nums.size();
 
-        for(int i=0;i<n;i++){
-            int leftSum=0,rightSum=0;
+        vector<int> prefix(n);
 
-            for(int j=0;j<i;j++){
-                leftSum+=nums[j];
-            }
+        prefix[0]=nums[0];
 
-            for(int j=i+1;j<n;j++){
-                rightSum+=nums[j];
-            }
-
-            if(leftSum==rightSum) return i;
+        for(int i=1;i<n;i++){
+            prefix[i]=prefix[i-1]+nums[i];
         }
 
+        for(int i=0;i<n;i++){
+            int leftSum=0;
+
+            if(i!=0){
+                leftSum=prefix[i-1];
+            }
+
+            int rightSum=prefix[n-1]-prefix[i];
+
+            if(leftSum==rightSum){
+                return i;
+            }
+        }
         return -1;
     }
-
 };
