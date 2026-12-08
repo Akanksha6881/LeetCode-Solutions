@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0228-summary-ranges) |
 | [0303-range-sum-query-immutable](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0189-rotate-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0189-rotate-array) |
 ## Linked List
 |  |
 | ------- |
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
