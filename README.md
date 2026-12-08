@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0704-binary-search](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
@@ -127,4 +128,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0189-rotate-array) |
+## Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
