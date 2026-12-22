@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [1046-last-stone-weight](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 ## Hash Table
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [1046-last-stone-weight](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
