@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [1046-last-stone-weight](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
+| [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Hash Table
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Divide and Conquer
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
+| [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
+| [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 ## Tree
 |  |
 | ------- |
@@ -178,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 ## Math
 |  |
 | ------- |
