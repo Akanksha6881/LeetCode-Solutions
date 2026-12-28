@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0198-house-robber) |
+| [0279-perfect-squares](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0338-counting-bits) |
 ## Two Pointers
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0112-path-sum) |
+| [0279-perfect-squares](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0733-flood-fill](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0733-flood-fill) |
 ## Binary Tree
 |  |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0371-sum-of-two-integers](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0371-sum-of-two-integers) |
 ## Stack
 |  |
@@ -239,4 +242,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0050-powx-n) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
