@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [1046-last-stone-weight](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1109-corporate-flight-bookings) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0881-boats-to-save-people](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [1094-car-pooling](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/1094-car-pooling) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Divide and Conquer
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0567-permutation-in-string](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
+| [0881-boats-to-save-people](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Linked List
 |  |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 ## Backtracking
 |  |
 | ------- |
@@ -284,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Akanksha6881/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
