@@ -9,15 +9,36 @@
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
-        unordered_set<ListNode*> st;
+        // unordered_set<ListNode*> st;
 
-        while(head!=NULL){
-            if(st.find(head)!=st.end()){
-                return head;
+        // while(head!=NULL){
+        //     if(st.find(head)!=st.end()){
+        //         return head;
+        //     }
+        //     st.insert(head);
+        //     head=head->next;
+        // }
+        // return NULL;
+
+        ListNode* slow=head;
+        ListNode* fast=head;
+
+        while(fast!=NULL && fast->next!=NULL){
+            slow=slow->next;
+            fast=fast->next->next;
+
+            if(slow==fast){
+                slow=head;
+
+                while(slow!=fast){
+                    slow=slow->next;
+                    fast=fast->next;
+                }
+
+                return slow;
             }
-            st.insert(head);
-            head=head->next;
         }
+
         return NULL;
     }
 };
